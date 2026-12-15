@@ -1,0 +1,20 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material must never be committed.
+*.keystore
+*.jks
+keystore.properties
+
+# Release binaries belong in GitHub Releases, not in source history.
+*.apk
+*.aab
+*.apks
+*.idsig
