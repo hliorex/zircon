@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zircon</string>
+    <string name="shortcut_usage_access">Usage access</string>
+    <string name="shortcut_usage_access_long">Grant usage access</string>
+</resources>
