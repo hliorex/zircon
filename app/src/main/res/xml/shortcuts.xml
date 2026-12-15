@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="usage_access"
+        android:shortcutLongLabel="@string/shortcut_usage_access_long"
+        android:shortcutShortLabel="@string/shortcut_usage_access">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.zircon.app.SetupActivity"
+            android:targetPackage="com.zircon.app" />
+    </shortcut>
+</shortcuts>
